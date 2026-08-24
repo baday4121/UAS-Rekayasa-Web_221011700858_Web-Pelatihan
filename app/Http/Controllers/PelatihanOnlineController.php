@@ -42,7 +42,7 @@ class PelatihanOnlineController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'gambar' => 'required|image|mimes:jpeg,png,jpg|max:2048',
+            'gambar' => 'required|image|mimes:jpeg,png,jpg|max:5120',
             'tema' => 'required|string|max:255',
             'mentor' => 'required|string|max:255',
             'platform' => 'required|string|max:255',
@@ -73,7 +73,7 @@ class PelatihanOnlineController extends Controller
         $pelatihan = PelatihanOnline::findOrFail($id);
 
         $request->validate([
-            'gambar' => 'nullable|image|mimes:jpeg,png,jpg|max:2048',
+            'gambar' => 'nullable|image|mimes:jpeg,png,jpg|max:5120',
             'tema' => 'required|string|max:255',
             'mentor' => 'required|string|max:255',
             'platform' => 'required|string|max:255',
